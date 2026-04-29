@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "82425290275",
+    "project_id": "kitty-cash-e017c",
+    "storage_bucket": "kitty-cash-e017c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:82425290275:android:180454bdf1b036417d5b96",
+        "android_client_info": {
+          "package_name": "com.example.kitty_cash"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA9Ne0RzyoAlAXP94q_YucGjbI_6tpyjY0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

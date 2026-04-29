@@ -1,0 +1,84 @@
+name: kitty_cash
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.10.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  flutter_riverpod: ^3.2.0
+  image_picker: ^1.2.1
+  share_plus: ^12.0.1
+  camera: ^0.10.5+9
+  http: ^1.2.0
+  dio: ^5.9.1
+  flutter_secure_storage: ^10.0.0
+  shared_preferences: ^2.5.4
+  intl: ^0.20.2
+  qr_flutter: ^4.1.0
+  cached_network_image: ^3.3.1
+  firebase_core: ^4.5.0
+  firebase_messaging: ^16.1.2
+  flutter_local_notifications: ^18.0.1
+  url_launcher: ^6.2.0
+  permission_handler: ^12.0.1
+  package_info_plus: ^8.0.0
+  device_info_plus: ^10.1.0
+  path_provider: ^2.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+  # 🔥 Splash
+  flutter_native_splash: ^2.4.0
+
+  # 🔥 App Icon
+  flutter_launcher_icons: ^0.13.1
+
+# ================= SPLASH =================
+flutter_native_splash:
+  color: "#000000"
+  image: assets/images/GCC.png
+
+  android_12:
+    image: assets/images/GCC.png
+    icon_background_color: "#000000"
+
+# ================= APP ICON =================
+flutter_launcher_icons:
+  android: true
+  ios: true
+
+  # 👉 SAME IMAGE USE (but properly cropped hona chahiye)
+  image_path: "assets/images/GCC.png"
+
+  # 🔥 FIX SMALL ICON ISSUE
+  adaptive_icon_background: "#000000"
+  adaptive_icon_foreground: "assets/images/GCC.png"
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/images/Logo.png
+    - assets/images/KittyCash.png
+    - assets/images/Coinmoney.png
+    - assets/images/refer.png
+    - assets/images/needle.jpeg
+    - assets/images/onboarding.png
+    - assets/images/onboarding2.png
+    - assets/images/onboarding3.png
+    - assets/images/illustration.png
+    - assets/images/profile.png
+    - assets/images/profile.jpg
+    - assets/images/refer_and_earn.jpg
+    - assets/images/Meter-1.png
+    - assets/images/GCC.png
